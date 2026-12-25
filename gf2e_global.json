@@ -21,8 +21,8 @@
     }
    },
    "assets": {
-    "game_icon": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/logo-200.png",
-    "game_background": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3308670/library_hero.jpg",
+    "game_icon": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/logo-200.png?v=5bc82a5935528bcd63562b7d9826b494",
+    "game_background": "https://gf2-us-image-cdn.sunborngame.com/prod/website/cms/7301EF55DE0F2C5D2DE394A2B5D1AC3D.jpeg",
     "game_live_background": ""
    },
    "game": {
@@ -52,8 +52,8 @@
   "screenshot_dir_relative_to": "game_dir"
  },
  "assets": {
-  "game_icon": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/logo-200.png",
-  "game_background": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3308670/library_hero.jpg",
+  "game_icon": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/logo-200.png?v=5bc82a5935528bcd63562b7d9826b494",
+  "game_background": "https://gf2-us-image-cdn.sunborngame.com/prod/website/cms/7301EF55DE0F2C5D2DE394A2B5D1AC3D.jpeg",
   "game_live_background": ""
  },
  "telemetry_hosts": [],
