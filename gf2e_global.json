@@ -1,0 +1,100 @@
+{
+ "version": 1,
+ "display_name": "Girls' Frontline 2: Exilium (Global)",
+ "biz": "gf2e_global",
+ "latest_version": "3.0.5400",
+ "game_versions": [
+  {
+   "metadata": {
+    "versioned_name": "Girls' Frontline 2: Exilium 3.0.5400 (Global)",
+    "version": "3.0.5400",
+    "download_mode": "DOWNLOAD_MODE_FILE",
+    "game_hash": "",
+    "index_file": "",
+    "res_list_url": "",
+    "diff_list_url": {
+     "game": "",
+     "en_us": "",
+     "zh_cn": "",
+     "ja_jp": "",
+     "ko_kr": ""
+    }
+   },
+   "assets": {
+    "game_icon": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/logo-200.png",
+    "game_background": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3308670/library_hero.jpg",
+    "game_live_background": ""
+   },
+   "game": {
+    "full": [
+     {
+      "file_url": "https://gf2-us-cdn.sunborngame.com/prod/package/PCClient/3.0.5400/GF2_Exilium_Origin.zip",
+      "compressed_size": "345318031",
+      "decompressed_size": "750470076",
+      "file_hash": "C4710E902FA799384C4A7EF2F6004B1F",
+      "file_path": "",
+      "region_code": ""
+     }
+    ],
+    "diff": []
+   },
+   "audio": {
+    "full": [],
+    "diff": []
+   }
+  }
+ ],
+ "paths": {
+  "audio_pkg_res_dir": "",
+  "exe_filename": "GF2_Exilium.exe",
+  "installation_dir": "",
+  "screenshot_dir": "",
+  "screenshot_dir_relative_to": "game_dir"
+ },
+ "assets": {
+  "game_icon": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/logo-200.png",
+  "game_background": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3308670/library_hero.jpg",
+  "game_live_background": ""
+ },
+ "telemetry_hosts": [],
+ "extra": {
+  "fps_unlock_options": [],
+  "graphics_api_options": {
+   "default": "",
+   "options": []
+  },
+  "switches": {
+   "fps_unlocker": false,
+   "jadeite": false,
+   "xxmi": false,
+   "graphics_api": false
+  },
+  "compat_overrides": {
+   "install_to_prefix": false,
+   "disable_protonfixes": true,
+   "protonfixes_id": "",
+   "protonfixes_store": "",
+   "stub_wintrust": false,
+   "block_first_req": false,
+   "proton_compat_config": [],
+   "override_runner": {
+    "linux": {
+     "enabled": false,
+     "runner_version": ""
+    },
+    "macos": {
+     "enabled": false,
+     "runner_version": ""
+    }
+   },
+   "min_runner_versions": [],
+   "winetricks_verbs": []
+  },
+  "steam_import_config": {
+   "enabled": false,
+   "steam_appid_txt": "",
+   "steam_api_dll": ""
+  },
+  "preload": {}
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Yaku manifests",
+  "description": "Extra game manifests for TwintailLauncher.",
+  "maintainers": [
+    "FranCasado207"
+  ],
+  "manifests": [
+    "gf2e_global.json"
+  ]
+}
